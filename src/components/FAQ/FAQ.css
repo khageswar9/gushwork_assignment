@@ -1,0 +1,93 @@
+.faq {
+  padding-block: var(--section-gap);
+  background: transparent;
+}
+
+.faq-list { margin-top: 32px; }
+
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-lg);
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 18px 20px;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--clr-heading);
+  gap: 12px;
+  transition: background var(--t-fast);
+}
+.faq-question:hover { background: var(--clr-bg-soft); }
+
+.faq-icon {
+  font-size: 22px;
+  color: var(--clr-muted);
+  flex-shrink: 0;
+  transition: transform var(--t), color var(--t-fast);
+  line-height: 1;
+}
+.faq-item.is-open .faq-icon { transform: rotate(45deg); color: var(--clr-primary); }
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease;
+}
+.faq-item.is-open .faq-answer { max-height: 400px; }
+
+.faq-answer p {
+  padding: 0 20px 20px;
+  font-size: 14px;
+  color: var(--clr-muted);
+  line-height: 1.8;
+}
+
+/* Email CTA */
+.email-cta {
+  margin-top: 36px;
+  background: #fff;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-xl);
+  padding: 22px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.email-cta-text h3 { font-size: 15px; font-weight: 700; color: var(--clr-heading); margin-bottom: 3px; }
+.email-cta-text p  { font-size: 13px; color: var(--clr-muted); }
+.email-cta-form    { display: flex; gap: 10px; flex-shrink: 0; }
+
+.email-input {
+  padding: 10px 16px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-md);
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  width: 220px;
+  background: #fff;
+  transition: border-color var(--t-fast);
+}
+.email-input:focus { border-color: var(--clr-primary); }
+
+@media (max-width: 768px) {
+  .email-cta      { flex-direction: column; align-items: flex-start; }
+  .email-cta-form { width: 100%; }
+  .email-input    { flex: 1; width: auto; }
+}
+@media (max-width: 480px) {
+  .faq { padding-block: 48px; }
+}

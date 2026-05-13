@@ -1,0 +1,41 @@
+:root {
+  --clr-accent:       #B91C1C;
+  --clr-primary:      #1D4ED8;
+  --clr-primary-dark: #1E3A8A;
+  --clr-orange:       #EA580C;
+  --clr-success:      #16A34A;
+  --clr-dark:         #0F172A;
+  --clr-heading:      #111827;
+  --clr-text:         #374151;
+  --clr-muted:        #6B7280;
+  --clr-faint:        #9CA3AF;
+  --clr-bg:           #FFFFFF;
+  --clr-bg-soft:      #F8FAFC;
+  --clr-bg-mid:       #F1F3F5;
+  --clr-border:       #E5E7EB;
+  --clr-border-dark:  #D1D5DB;
+
+  --font:      'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-logo: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  --max-w:       1280px;
+  --header-h:    80px;
+  --section-gap: 100px;
+
+  --r-sm:  5px;
+  --r-md:  10px;
+  --r-lg:  14px;
+  --r-xl:  20px;
+  --r-2xl: 28px;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.06);
+  --shadow:    0 4px 14px rgba(0,0,0,.08);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,.12);
+  --shadow-xl: 0 24px 60px rgba(0,0,0,.16);
+
+  --t:      .3s ease;
+  --t-fast: .18s ease;
+}
+
+@media (max-width: 1024px) { :root { --section-gap: 72px; } }
+@media (max-width:  768px) { :root { --section-gap: 56px; --header-h: 64px; } }
